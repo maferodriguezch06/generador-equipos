@@ -1023,16 +1023,6 @@ if not uploaded:
     st.session_state.result_data = None
     st.session_state.show_success = False
 
-    st.markdown(
-        """
-        <div class="file-note">
-          El archivo debe contener exactamente 20 participantes y conservar la
-          clasificación de preguntas en las columnas AN y AO.
-        </div>
-        """,
-        unsafe_allow_html=True,
-    )
-
 else:
     st.markdown('<div class="action-row">', unsafe_allow_html=True)
     left, center, right = st.columns([1.2, 1, 1.2])
